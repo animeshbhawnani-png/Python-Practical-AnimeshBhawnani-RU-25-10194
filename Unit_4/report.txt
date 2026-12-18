@@ -1,0 +1,16 @@
+SERVER LOG REPORT
+Total lines: 20
+Total words: 120
+Total characters: 992
+
+Severity counts
+INFO 12
+WARNING 4
+ERROR 4
+
+Top 5 message words
+user 12
+successful 8
+database 8
+connection 8
+login 4
